@@ -111,6 +111,11 @@ In order to over come these problems an automatic robot can be constructed .
 
 ![](https://user-images.githubusercontent.com/42733387/46584760-b1116080-ca84-11e8-8598-349c541f73dd.png)
 
+           Fig 8 image courtesy [10]
+
+
+
+
 
 
 

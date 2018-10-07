@@ -69,6 +69,15 @@ No step has been taken to desilt the lake and make it free from sewage.
 ![](https://user-images.githubusercontent.com/42733387/46584300-56293a80-ca7f-11e8-8a7a-4cd5500cb56f.png)
 
 
+                                                            Fig.3 image courtesy[5]
+In order to over come these problems an automatic robot can be constructed .
+
+## 1.3 EXISTING SOLUTIONS  
+                         
+### 4)RIVER CLEANING TRASH SKIMMERS.
+
+
+
 
 
  

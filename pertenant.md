@@ -61,15 +61,14 @@ No step has been taken to desilt the lake and make it free from sewage.
 
 ![](https://user-images.githubusercontent.com/42733387/46584242-83291d80-ca7e-11e8-852d-7f60f09384bd.png)
 
-
-                  Fig.3 image courtesy [4]
+                   Fig.3 image courtesy [4]
 
 ### 3)WATER HYACINTH PROBLEM
 
 ![](https://user-images.githubusercontent.com/42733387/46584300-56293a80-ca7f-11e8-8a7a-4cd5500cb56f.png)
 
 
-                                                            Fig.3 image courtesy[5]
+                    Fig.4 image courtesy[5]
 In order to over come these problems an automatic robot can be constructed .
 
 ## 1.3 EXISTING SOLUTIONS  
@@ -78,7 +77,7 @@ In order to over come these problems an automatic robot can be constructed .
 
 ![](https://user-images.githubusercontent.com/42733387/46584398-42320880-ca80-11e8-9ecb-ee534d2ad2b0.png)
 
-          Fig 4 image courtesy [6]                                                                
+          Fig 5 image courtesy [6]                                                                
 
 
 ### 5)ROBOTIC VACUUM SHIP
@@ -87,14 +86,14 @@ In order to over come these problems an automatic robot can be constructed .
 ![](https://user-images.githubusercontent.com/42733387/46584479-5a565780-ca81-11e8-8a3d-84f11ad07a2a.png)
 
 
-         Fig.5 image courtesy [7]
+         Fig.6 image courtesy [7]
 
 ### 6)SAWFISH REMOTE OPERATED LAKE WEED CUTTER
 
 ![](https://user-images.githubusercontent.com/42733387/46584539-334c5580-ca82-11e8-8816-2e640f87f8db.png)
 
 
-                                Fig.6 image courtesy [8]
+                                Fig.7 image courtesy [8]
 
 
 
@@ -103,7 +102,7 @@ In order to over come these problems an automatic robot can be constructed .
 ![](https://user-images.githubusercontent.com/42733387/46584685-f7b28b00-ca83-11e8-9eba-aca44404f15f.png)
 ![](https://user-images.githubusercontent.com/42733387/46584715-3ba59000-ca84-11e8-8f6a-74a1709edd3d.png)
 
-               Fig.7  image courtesy [9]
+               Fig.8  image courtesy [9]
 
 
 ### 8) WEED REMOVING ROBOT
@@ -111,7 +110,7 @@ In order to over come these problems an automatic robot can be constructed .
 
 ![](https://user-images.githubusercontent.com/42733387/46584760-b1116080-ca84-11e8-8598-349c541f73dd.png)
 
-           Fig 8 image courtesy [10]
+           Fig 9 image courtesy [10]
 
 
 

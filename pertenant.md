@@ -78,6 +78,12 @@ In order to over come these problems an automatic robot can be constructed .
 
 ![](https://user-images.githubusercontent.com/42733387/46584398-42320880-ca80-11e8-9ecb-ee534d2ad2b0.png)
 
+          Fig 4 image courtesy [6]                                                                
+
+
+### 5)ROBOTIC VACUUM SHIP
+
+
 
 
 

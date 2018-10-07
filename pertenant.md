@@ -76,6 +76,8 @@ In order to over come these problems an automatic robot can be constructed .
                          
 ### 4)RIVER CLEANING TRASH SKIMMERS.
 
+![](https://user-images.githubusercontent.com/42733387/46584398-42320880-ca80-11e8-9ecb-ee534d2ad2b0.png)
+
 
 
 

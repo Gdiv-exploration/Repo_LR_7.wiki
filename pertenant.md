@@ -49,3 +49,6 @@ No step has been taken to desilt the lake and make it free from sewage.
 ## TYPES OF PROBLEMS FACED BY UNKAL LAKE:
 
 ### 1)Garbage thrown on the banks of Unkal lake.
+
+
+![](https://user-images.githubusercontent.com/42733387/46584134-2416d900-ca7d-11e8-9263-87450e2e70c0.png)

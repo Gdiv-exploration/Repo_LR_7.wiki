@@ -100,7 +100,7 @@ In order to over come these problems an automatic robot can be constructed .
 
 ###  7)SEA BIN
 
-
+![](https://user-images.githubusercontent.com/42733387/46584685-f7b28b00-ca83-11e8-9eba-aca44404f15f.png)
 
 
 

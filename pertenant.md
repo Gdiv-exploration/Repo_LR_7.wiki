@@ -52,3 +52,8 @@ No step has been taken to desilt the lake and make it free from sewage.
 
 
 ![](https://user-images.githubusercontent.com/42733387/46584134-2416d900-ca7d-11e8-9263-87450e2e70c0.png)
+
+
+                         FIG.2  image courtesy [3]
+
+### 2)SEWAGE PROBLEM

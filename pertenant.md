@@ -33,3 +33,19 @@ Unkal lake in Hubli is suffering from various pollution issues. Hubli-Dharwad Mu
 
 
 ![](https://user-images.githubusercontent.com/42733387/46583995-c46bfe00-ca7b-11e8-9c28-8772f07a8f55.png)
+
+                                                      
+                      Fig. 1 image courtesy [1]
+
+                                                        
+Unkal lake, which once supplied drinking water to the city, is fast getting polluted due to excess discharge of sewage into the lake from surrounding places.
+
+Even though the district administration and HDMC authorities have taken up the work, it's still going at a snail's pace. The lake's condition is so pathetic that most of the people who are residing in Unkal have started using the water to wash their clothes, utensils and animals.
+
+Water is being contaminated due to excess release of sewage from Navanagar, Byaridevarkoppa and other surrounding places. Unkal lake is one among the few-survived lakes in twin cities. This lake is spread across 200 acres of land but most of it has been encroached upon [2].The unmindful act of people who are dumping garbage, waste and washing clothes has spoilt the lake's beauty. The lake, in spite of being located on the Hubli-Dharwad main road, has been neglected for many years.When environmentalists and localities raised their concern over the condition, HDMC and the district administration have decided to give a facelift to the lake. They started the cleaning last year but the work is still incomplete.
+
+No step has been taken to desilt the lake and make it free from sewage. 
+
+## TYPES OF PROBLEMS FACED BY UNKAL LAKE:
+
+### 1)Garbage thrown on the banks of Unkal lake.

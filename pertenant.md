@@ -62,3 +62,10 @@ No step has been taken to desilt the lake and make it free from sewage.
 ![](https://user-images.githubusercontent.com/42733387/46584242-83291d80-ca7e-11e8-852d-7f60f09384bd.png)
 
 
+                  Fig.3 image courtesy [4]
+
+### 3)WATER HYACINTH PROBLEM
+ 
+
+
+

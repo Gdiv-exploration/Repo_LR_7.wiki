@@ -31,4 +31,5 @@ Unkal lake in Hubli is suffering from various pollution issues. Hubli-Dharwad Mu
 
  ###  UNKAL LAKE
 
-![]((https://user-images.githubusercontent.com/42733387/46583924-1eb88f00-ca7b-11e8-9ef4-b668b575fc2c.png)
+
+![](https://user-images.githubusercontent.com/42733387/46583995-c46bfe00-ca7b-11e8-9c28-8772f07a8f55.png)

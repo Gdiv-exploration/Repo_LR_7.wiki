@@ -87,6 +87,12 @@ In order to over come these problems an automatic robot can be constructed .
 ![](https://user-images.githubusercontent.com/42733387/46584479-5a565780-ca81-11e8-8a3d-84f11ad07a2a.png)
 
 
+         Fig.5 image courtesy [7]
+
+### 6)SAWFISH REMOTE OPERATED LAKE WEED CUTTER
+
+
+
 
 
 

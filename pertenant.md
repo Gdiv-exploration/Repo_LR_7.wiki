@@ -94,6 +94,14 @@ In order to over come these problems an automatic robot can be constructed .
 ![](https://user-images.githubusercontent.com/42733387/46584539-334c5580-ca82-11e8-8816-2e640f87f8db.png)
 
 
+                                Fig.6 image courtesy [8]
+
+
+
+###  7)SEA BIN
+
+
+
 
 
 

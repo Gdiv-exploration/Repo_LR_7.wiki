@@ -122,6 +122,8 @@ PRODUCT NAME | FUNCTIONS | COST | DIMENSIONS | MECHANISM   INVOVLED | COMPONENTS
 
 ### Questions asked to client / users for arriving at Objectives, Functions and Constraints.
 
+![](https://user-images.githubusercontent.com/42733387/46585106-0603a580-ca8a-11e8-90b2-04849881384a.png)
+
                                 
 
 

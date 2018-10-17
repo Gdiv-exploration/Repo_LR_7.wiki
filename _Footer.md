@@ -56,3 +56,9 @@ Function 3
 
 ## Task 2.4: complete the morphological chart by exploring the other alternative means of achieving the functions. (you are allowed to use internet to explore means)
 
+|Function |mean1|	mean 2|	mean 3|	mean 4|
+|---|---|---|---|---|
+|Movement	|Fans |Wheel	|Fins|	Wheel|
+|Collection of waste|	Lifter|	Bucket|	Plucker	Net|
+|Removal of weeds |Blades	|Rotavator|	Plucker|	Collector|
+

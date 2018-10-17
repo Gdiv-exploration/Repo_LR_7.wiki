@@ -63,3 +63,8 @@ Function 3
 |Removal of weeds |Blades	|Rotavator|	Plucker|	Collector|
 |Storage of waste	|Trash tank	|Collecter|	Net|	------------|
 
+
+## Task 2.5 ideate the solution for the defined problem definition
+### Concept 1
+
+

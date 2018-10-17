@@ -68,4 +68,4 @@ Function 3
 ### Concept 1
 ![](https://user-images.githubusercontent.com/42757878/47101500-dc036d80-d257-11e8-9f16-a89f04580814.png)
 
-
+## Concept 2

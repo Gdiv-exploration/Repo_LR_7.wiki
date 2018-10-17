@@ -86,3 +86,14 @@ Function 3
 ## Task 2.6 concept selection
 
 ### 2.6.1 Assign weightage to each of the objectives 
+
+
+
+|### Objectives|	Weightage|
+|---|---|
+|Safety|	2|
+|Easy to use|	5|
+|Collection of different typeof wastes|	4|
+|Use of standard parts	|1|
+|Cost|	3|
+

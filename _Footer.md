@@ -61,4 +61,5 @@ Function 3
 |Movement	|Fans |Wheel	|Fins|	Wheel|
 |Collection of waste|	Lifter|	Bucket|	Plucker	Net|
 |Removal of weeds |Blades	|Rotavator|	Plucker|	Collector|
+|Storage of waste	|Trash tank	|Collecter|	Net|	------------|
 

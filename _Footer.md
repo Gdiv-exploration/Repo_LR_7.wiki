@@ -71,3 +71,5 @@ Function 3
 ## Concept 2
 
 ![](https://user-images.githubusercontent.com/42757878/47101864-d4909400-d258-11e8-8922-9565bf421e46.png)
+
+## Concept 3

@@ -120,4 +120,13 @@ Function 3
 |1	|Cost	|-3|	The cost of this machine is affordable . |
 |2|	Safety	|2	|It does not harm aquatic animals.|
 |2|	Easy to use	|-5|	Working process is complicated.|
+|2|	Collects different types of wastes|	-4|	Collection  of waste is improper.|
+|2|	Use of standard parts	|2|	Standard parts used are having higher durability and are light weighted. |
+|2|	Cost	|-2|	Cost is very high.|
+|3|	Easy to use|	Datum	|Portable and easy to operate.|
+|3|	Collects different types of wastes|	Datum|	The machine collects different types of waste like garbage,weedetc| .
+|3|	Use of standard parts	|Datum	|Standard parts used are having higher durability and are light weighted. |
+|4|	Safety	|-2	|Harms aquatic animals.|
+|4|	Collects different types of wastes|0|The machine collects different types of waste like garbage, weeds etc .|
+|4|	Use of standard parts|	0|	Standard parts used are having higher durability and are light weighted.|
 

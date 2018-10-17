@@ -77,3 +77,5 @@ Function 3
 ![](https://user-images.githubusercontent.com/42757878/47102047-4cf75500-d259-11e8-8587-deed86c88b48.png)
 
 ## Concept 4
+
+![](https://user-images.githubusercontent.com/42757878/47102217-be370800-d259-11e8-8a4f-bbe14a8c3970.png)

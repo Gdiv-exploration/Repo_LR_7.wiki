@@ -107,3 +107,4 @@ Function 3
 |Easy to use	|++	|-|	Datum|	-|
 |Collection of different types of wastes|	+	|-|	Datum	|0|
 
+![](https://user-images.githubusercontent.com/42757878/47103107-166f0980-d25c-11e8-826a-983dcf83b19b.png)

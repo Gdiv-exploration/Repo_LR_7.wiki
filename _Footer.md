@@ -97,3 +97,4 @@ Function 3
 |Use of standard parts	|1|
 |Cost|	3|
 
+# 2.6.2PUGH Chart

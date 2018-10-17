@@ -66,5 +66,6 @@ Function 3
 
 ## Task 2.5 ideate the solution for the defined problem definition
 ### Concept 1
+![](https://user-images.githubusercontent.com/42757878/47101500-dc036d80-d257-11e8-9f16-a89f04580814.png)
 
 

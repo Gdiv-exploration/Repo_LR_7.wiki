@@ -45,3 +45,4 @@ Function 3
 |2. Material|	2.waste and debris|
 |3.Data (code inbuilt program)	|3.Movement|
 
+![](https://user-images.githubusercontent.com/42757878/47099442-ed964680-d252-11e8-82c4-366e10e5993a.png)

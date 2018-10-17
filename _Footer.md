@@ -79,3 +79,10 @@ Function 3
 ## Concept 4
 
 ![](https://user-images.githubusercontent.com/42757878/47102217-be370800-d259-11e8-8a4f-bbe14a8c3970.png)
+
+
+
+
+## Task 2.6 concept selection
+
+### 2.6.1 Assign weightage to each of the objectives 

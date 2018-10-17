@@ -110,3 +110,14 @@ Function 3
 ![](https://user-images.githubusercontent.com/42757878/47103107-166f0980-d25c-11e8-826a-983dcf83b19b.png)
 
 ### Justifications:
+
+|Design Idea NO|	Objective|	Score given|	Justifications|
+|---|---|---|---|
+|1|	Safety	|2	|It does not harm any aquatic animals.|
+|1|	Easy to use	|10|	It is portable and easy to operate.|
+|1|	Collects different types of waste|	4|	The machine collects different types of waste like garbage, weeds etc .|
+|1	|Use of standard parts|	1|	All the parts used are having higher durability And are light weighted.|
+|1	|Cost	|-3|	The cost of this machine is affordable . |
+|2|	Safety	|2	|It does not harm aquatic animals.|
+|2|	Easy to use	|-5|	Working process is complicated.|
+

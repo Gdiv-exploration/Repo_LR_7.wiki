@@ -129,4 +129,6 @@ Function 3
 |4|	Safety	|-2	|Harms aquatic animals.|
 |4|	Collects different types of wastes|0|The machine collects different types of waste like garbage, weeds etc .|
 |4|	Use of standard parts|	0|	Standard parts used are having higher durability and are light weighted.|
+|4|	Use of standard parts|	0|	Standard parts used are having higher durability and are light weighted.|
+|4|	Cost|	-3|	Cost is high.|
 

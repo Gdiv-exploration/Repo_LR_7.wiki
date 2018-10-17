@@ -46,3 +46,7 @@ Function 3
 |3.Data (code inbuilt program)	|3.Movement|
 
 ![](https://user-images.githubusercontent.com/42757878/47099442-ed964680-d252-11e8-82c4-366e10e5993a.png)
+
+## 2.3 Write the glass box representation of the system in terms of functional blocks
+
+### (represent material, energy and data interactions with different colours)

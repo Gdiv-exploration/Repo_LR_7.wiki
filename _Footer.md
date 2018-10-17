@@ -14,3 +14,5 @@ Design a device that should be able to collect floating waste and clean the lake
 4. Alert the operator once collected waste exceeds 10 kg.
 
 ## 2.1 use case diagrams  
+
+![](https://user-images.githubusercontent.com/42757878/47093914-c5551a80-d247-11e8-986b-e3d2e96964f5.png)

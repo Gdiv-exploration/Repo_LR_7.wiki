@@ -98,3 +98,12 @@ Function 3
 |Cost|	3|
 
 # 2.6.2PUGH Chart
+
+
+
+|### Objectives	|Design Idea 1|	Design Idea 2|	Design Idea 3	|Design Idea 4|
+|---|----|---|---|---|
+|Safety	|+	|+|	Datum	|-|
+|Easy to use	|++	|-|	Datum|	-|
+|Collection of different types of wastes|	+	|-|	Datum	|0|
+

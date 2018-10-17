@@ -50,3 +50,5 @@ Function 3
 ## 2.3 Write the glass box representation of the system in terms of functional blocks
 
 ### (represent material, energy and data interactions with different colours)
+
+![](https://user-images.githubusercontent.com/42757878/47099992-1965fc00-d254-11e8-8948-2c8d565e72ac.png)

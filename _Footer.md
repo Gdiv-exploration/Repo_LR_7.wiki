@@ -52,3 +52,7 @@ Function 3
 ### (represent material, energy and data interactions with different colours)
 
 ![](https://user-images.githubusercontent.com/42757878/47099992-1965fc00-d254-11e8-8948-2c8d565e72ac.png)
+
+
+## Task 2.4: complete the morphological chart by exploring the other alternative means of achieving the functions. (you are allowed to use internet to explore means)
+

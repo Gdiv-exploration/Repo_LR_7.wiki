@@ -13,7 +13,7 @@ Design a device that should be able to collect floating waste and clean the lake
 ### 2.1 use case diagrams  
 
 
-
+### System name:  Automatic cleaning machine
 
 
 

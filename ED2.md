@@ -43,3 +43,4 @@ Function 3
  (you are allowed to use internet to explore means)
 
 
+![](https://user-images.githubusercontent.com/42757878/47173188-0c680c00-d32b-11e8-8e2f-4872ef024577.png)

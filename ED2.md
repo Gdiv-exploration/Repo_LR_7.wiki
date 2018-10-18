@@ -15,6 +15,7 @@ Design a device that should be able to collect floating waste and clean the lake
 
 ### System name:  Automatic cleaning machine
 
+![](https://user-images.githubusercontent.com/42757878/47171627-cf9a1600-d326-11e8-8845-9cec17099142.png)
 
 
 

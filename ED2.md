@@ -64,3 +64,5 @@ Function 3
 
 
 ## 2.6.2PUGH Chart
+
+![](https://user-images.githubusercontent.com/42757878/47174463-3ff86580-d32e-11e8-93de-8bbc672d807b.png)

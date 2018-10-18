@@ -30,16 +30,3 @@ Function 3
 
 ## 2.2 List the inputs, outputs of the system and represent black box model
 
-## |Inputs|	Outputs|
-
-   |---|---|
-
-|1. Power (battery / cell)|	1.Sound , Mechanical energy|
-
-|2. Material	|2.waste and debris|
-
-3.Data (code inbuilt program)	|3.Movement|
-|
-
-
-

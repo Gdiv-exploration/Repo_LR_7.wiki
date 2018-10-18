@@ -70,3 +70,5 @@ Function 3
 ![](https://user-images.githubusercontent.com/42757878/47174554-877ef180-d32e-11e8-8221-7a9e5f51892f.png)
 
 ## Justifications:
+
+![](https://user-images.githubusercontent.com/42757878/47174708-fbb99500-d32e-11e8-8d6a-040eee47a9ca.png)

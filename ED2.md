@@ -49,3 +49,4 @@ Function 3
 
 ## Task 2.5 ideate the solution for the defined problem definition
 ### Concept 1
+![](https://user-images.githubusercontent.com/42757878/47173483-d0817680-d32b-11e8-8e56-1d2b167b1332.png)

@@ -52,3 +52,4 @@ Function 3
 ![](https://user-images.githubusercontent.com/42757878/47173483-d0817680-d32b-11e8-8e56-1d2b167b1332.png)
 
 ### Concept 2
+![](https://user-images.githubusercontent.com/42757878/47173610-248c5b00-d32c-11e8-8ecd-23a1f6853877.png)

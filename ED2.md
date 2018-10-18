@@ -17,5 +17,29 @@ Design a device that should be able to collect floating waste and clean the lake
 
 ![](https://user-images.githubusercontent.com/42757878/47171627-cf9a1600-d326-11e8-8845-9cec17099142.png)
 
+## 2.1.1 List the tasks associated with each of the functions as indicated in the use case diagrams
+Function 1
+1.Detecting wastage.
+2.Alert the over weight.
+Function 2
+1.Lifting the waste from the lake.
+2.Storing waste in the collector.
+Function 3
+1.Swim’s on the water.
+2.Disposing of waste from machine.
+
+## 2.2 List the inputs, outputs of the system and represent black box model
+
+## |Inputs|	Outputs|
+
+   |---|---|
+
+|1. Power (battery / cell)|	1.Sound , Mechanical energy|
+
+|2. Material	|2.waste and debris|
+
+3.Data (code inbuilt program)	|3.Movement|
+|
+
 
 

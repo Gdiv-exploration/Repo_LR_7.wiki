@@ -31,3 +31,5 @@ Function 3
 ## 2.2 List the inputs, outputs of the system and represent black box model
 
 ![]( https://user-images.githubusercontent.com/42757878/47172557-741d5780-d329-11e8-957a-668faef1cc90.png)
+
+![](https://user-images.githubusercontent.com/42757878/47172670-bba3e380-d329-11e8-91a3-b01dcd621c9b.png)

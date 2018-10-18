@@ -46,3 +46,6 @@ Function 3
 ![](https://user-images.githubusercontent.com/42757878/47173188-0c680c00-d32b-11e8-8e2f-4872ef024577.png)
 
 ![](https://user-images.githubusercontent.com/42757878/47173329-68cb2b80-d32b-11e8-8ef8-ffb2c30356c4.png)
+
+## Task 2.5 ideate the solution for the defined problem definition
+### Concept 1

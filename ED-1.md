@@ -87,12 +87,10 @@ Design a device that should be able to collect floating waste and clean the lake
 
 2. It's weight should not exceed more than 5kg
 
-3. Machine should be able to handle waste upto 10 Kgs
-
 
 ### Problem definition version1.2
 
-The machine will automatically sails and cleans ,and collects all garbage and stores and it separates the plastic from other wastes.and it displays the working process and data of amount of waste collected, cleaned in the particular area.
+The machine will automatically sails and cleans ,and collects all garbage and stores in collector.
 |---|
 
 
@@ -103,13 +101,10 @@ The machine will automatically sails and cleans ,and collects all garbage and st
 
 2. It should move the collected waste into storage bin.
 
-3. Alert the operator once collected waste exceeds 10 kg.
-
-
 
 ### 1.3 Problem definition
 
-Design a device that should be able to collect floating waste and clean the lake without harming other aquatic animals. The device should be able to continuously work for longer hours. The machine should automatically sail, clean, collects all garbage and store it. Device should display the working process and data of amount of waste collected, cleaned in the particular area. Its weight should not exceed more than 5kg. The device should not cost more than 4,000.
+Design a device that should be able to collect floating waste and clean the lake without harming other aquatic animals. The device should be able to continuously work for longer hours. The machine should automatically sail, clean, collects all garbage and store it. Its weight should not exceed more than 5kg. The device should not cost more than 4,000.
 |---|
 
 

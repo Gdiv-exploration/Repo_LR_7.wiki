@@ -9,3 +9,7 @@
 ## BUILDING
 
 ![](https://user-images.githubusercontent.com/42757878/49563856-91dd6500-f947-11e8-9b65-1339bb7a84a9.png)
+
+## TESTING
+
+Finally we have controlled the backward ,forword ,left and right motion through bluetooth module

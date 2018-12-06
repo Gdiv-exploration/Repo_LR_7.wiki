@@ -55,7 +55,7 @@ Function 3
 ### Concept 4
 
 
-
+![](https://user-images.githubusercontent.com/42757878/49560862-280a8e80-f93a-11e8-80fe-a042c4ade8d8.png)
 
 
 ## 2.6.2PUGH Chart

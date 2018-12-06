@@ -10,3 +10,7 @@
 ## 3D MODEL
 
 ![](https://user-images.githubusercontent.com/42757878/49562049-e2e95b00-f93f-11e8-9d8a-0e10d5b5e5f2.png)
+
+## TESTING
+
+ we have used two motors to move forword and backward

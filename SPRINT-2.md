@@ -9,3 +9,7 @@
 ## CIRCUIT
 
 ![](https://user-images.githubusercontent.com/42757878/49563498-26df5e80-f946-11e8-843d-cd8e6c62bfba.png)
+
+## TESTING
+
+we have used another two motors to get left and right motion
